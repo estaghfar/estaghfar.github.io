@@ -28,6 +28,7 @@
  a{color:var(--brand)}
  footer{color:var(--mut);font-size:.9em;text-align:center;padding:20px}
  [dir=rtl]{text-align:right}[dir=ltr]{text-align:left}
+table{table-layout:fixed;width:100%}th:first-child,td:first-child{width:36%}table:has(th:nth-child(3)) th,table:has(th:nth-child(3)) td{width:33.3%}td,li,p{overflow-wrap:anywhere}td code,li code{white-space:normal;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -41,84 +42,100 @@
 <p dir="rtl"><strong>معرّف الحزمة:</strong> <code>com.kaf.istighfar</code></p>
 <p dir="rtl"><strong>الناشر:</strong> Ammar Alshaer</p>
 <p dir="rtl"><strong>بريد التواصل:</strong> ammarfor@gmail.com</p>
-<p dir="rtl"><strong>تاريخ آخر تحديث:</strong> 2026-11-05 &middot; <strong>إصدار التطبيق:</strong> 2.5.1</p>
+<p dir="rtl"><strong>تاريخ آخر تحديث:</strong> 2026-12-31 &middot; <strong>إصدار التطبيق:</strong> 4.9.0</p>
 <hr>
-<h3 dir="rtl">١. الخلاصة في أربعة أسطر</h3>
+<h3 dir="rtl">1. الخلاصة في أربعة أسطر</h3>
 <ul dir="rtl">
-<li>التطبيق يعمل <strong>كاملاً بلا إنترنت</strong>، وبياناتُك تبقى على جهازك ما لم تُسجّل الدخول بحساب جوجل بنفسك.</li>
-<li>إن سجّلتَ الدخول — وهو <strong>اختياريٌّ محض</strong> — يُرفَع شيئان لا ثالثَ لهما: <strong>بريدُك الإلكتروني ومعرّفُ حسابك</strong> (لأجل الدخول)، و<strong>مجموعُ أذكارك لكل يوم مع وقتِ آخر تسجيلٍ فيه</strong>.</li>
-<li><strong>لا إعلانات · لا تحليلات · لا تتبُّع · لا بيعَ بيانات · لا مشاركةَ مع أيّ طرفٍ ثالث.</strong></li>
-<li><strong>لا يُسجَّل صوتٌ أبداً</strong>، ولا يُقرأ موقعُك ولا جهاتُ اتصالك ولا صورُك ولا ملفاتُك — إلّا ملفَّ نسخةٍ احتياطية <strong>تختاره أنت</strong> عند ضغطك زرَّ «📥 استيراد»، ولا يُقرأ غيرُه ولا يُرسَل إلى أحد.</li>
+<li>التطبيق يعمل <strong>بلا إنترنت</strong>، إلا ما تطلبه أنت: صوتُ المصحف وتفسيرُه، ووضعا «تلاوة» و«سمّع»، والمزامنةُ الاختيارية. وبياناتُك تبقى على جهازك ما لم تُسجّل الدخول بحساب جوجل بنفسك.</li>
+<li>إن سجّلتَ الدخول — وهو <strong>اختياريٌّ محض</strong> — تُرفَع ثلاثةُ أشياء: <strong>بريدُك الإلكتروني ومعرّفُ حسابك</strong> (لأجل الدخول)، و<strong>مجموعُ أذكارك لكل يوم مع وقتِ آخر تسجيلٍ فيه</strong>، و<strong>إعداداتُ التطبيق</strong> ومنها موضعُك وعلاماتُك في المصحف.</li>
+<li><strong>لا إعلانات · لا تحليلات · لا تتبُّع · لا بيعَ بيانات.</strong> وما تتصل به ميزاتُ المصحف حين تستعملها مذكورٌ كلُّه في البندين 2.4 و2.5.</li>
+<li><strong>التطبيق لا يسجّل صوتَك ولا يحفظه أبداً</strong>، ولا تُقرأ جهاتُ اتصالك ولا صورُك ولا ملفاتُك — إلّا ملفاً <strong>تختاره أنت</strong>: نسخةً احتياطية عند ضغطك «📥 استيراد»، أو صوتاً للأذان من جوالك. ولا يُقرأ غيرُه ولا يُرسَل إلى أحد.</li>
 </ul>
 <hr>
-<h3 dir="rtl">٢. ما الذي يجمعه التطبيق ولا يجمعه</h3>
-<h4 dir="rtl">٢-١ قبل تسجيل الدخول (الوضع الافتراضي)</h4>
-<p dir="rtl"><strong>لا يُجمع شيءٌ ولا يُرسَل شيء.</strong> لا يُنشئ التطبيق أيّ اتصالٍ بالشبكة، ويحفظ كلَّ ما تُدخِله في تخزينٍ خاصٍّ داخل جهازك لا يقرؤه غيرُ التطبيق. تسجيلُ الدخول لا يقع تلقائياً ولا عند التثبيت، بل بضغطتك على زرّ «☁ الدخول بحساب جوجل» وحدها.</p>
-<h4 dir="rtl">٢-٢ بعد تسجيل الدخول بحساب جوجل (اختياري)</h4>
+<h3 dir="rtl">2. ما الذي يجمعه التطبيق ولا يجمعه</h3>
+<h4 dir="rtl">2.1 قبل تسجيل الدخول (الوضع الافتراضي)</h4>
+<p dir="rtl"><strong>لا نجمع منك شيئاً.</strong> ولا يتّصل التطبيق بالإنترنت إلا حين تطلب أنت صوتَ المصحف أو تفسيرَه (البند 2.5)، ويحفظ كلَّ ما تُدخِله في تخزينٍ خاصٍّ داخل جهازك لا يقرؤه غيرُ التطبيق. تسجيلُ الدخول لا يقع تلقائياً ولا عند التثبيت، بل بضغطتك على زرّ «☁ الدخول بحساب جوجل» وحدها.</p>
+<h4 dir="rtl">2.2 بعد تسجيل الدخول بحساب جوجل (اختياري)</h4>
 <p dir="rtl">يُجمَع ما يلي <strong>فقط</strong>:</p>
 <table dir="rtl">
 <tr><th>ما يُجمَع</th><th>أين يُخزَّن</th><th>لماذا</th></tr>
 <tr><td><strong>بريدُك الإلكتروني</strong> ومعرّفُ المستخدم (UID) وتواريخُ الدخول</td><td>Firebase Authentication (خدمة جوجل)</td><td>إثباتُ هويتك كي تصل بياناتُك إلى جهازك أنت لا إلى غيره، وعرضُ بريدك في شاشة الإعدادات لتعلم بأيّ حسابٍ أنت داخل</td></tr>
 <tr><td><strong>مجموعُ الأذكار لكلّ يوم</strong> مع <strong>وقت آخر تسجيلٍ في ذلك اليوم</strong> (ساعة ودقيقة)</td><td>Cloud Firestore، في المسار <code>users/{معرّفك}/sync/days_YYYY</code> — وثيقةٌ لكلّ سنة</td><td>مزامنةُ ورِدك بين أجهزتك، واستعادتُه إن غيّرتَ الجهاز أو أعدتَ التثبيت</td></tr>
+<tr><td><strong>إعداداتُ التطبيق</strong>: التذكيرُ والهدفُ والأصوات والمظهر، وموضعُك في المصحف وعلاماتُك وصفحاتُ وردك ومواضعُ المراجعة</td><td>Cloud Firestore، في المسار <code>users/{معرّفك}/sync/cfg</code></td><td>لتجد إعداداتك وموضعك كما تركتَها على أجهزتك</td></tr>
 </table>
-<p dir="rtl">شكلُ السجل السحابيّ الواحد حرفيّاً: <code>&quot;2026-09-06&quot;: { &quot;v&quot;: 300, &quot;at&quot;: &quot;21:40&quot; }</code> — أي: تاريخُ اليوم، والعددُ الكلّيّ فيه، ووقتُ آخر تسجيل. لا شيءَ سواه.</p>
+<p dir="rtl">شكلُ السجل السحابيّ الواحد حرفيّاً: <code>&quot;2026-09-06&quot;: { &quot;v&quot;: 300, &quot;at&quot;: &quot;21:40&quot;, &quot;m&quot;: 200, &quot;s&quot;: 100 }</code> — أي: تاريخُ اليوم، والعددُ الكلّيّ فيه، ووقتُ آخر تسجيل، ونصيبُ اليدويّ والمسبحة منه. لا شيءَ سواه.</p>
 <p dir="rtl"><strong>متى تجري المزامنة؟</strong> بعد دخولك، تجري تلقائياً عند فتح التطبيق، وعند مواعيد التذكير، وعند تسجيلك عدداً من شريط الإشعارات — <strong>ولو كان التطبيق مغلقاً</strong>. ويمكنك تشغيلها يدوياً بزرّ «🔄 زامن الآن».</p>
-<h4 dir="rtl">٢-٣ ما يبقى على جهازك ولا يغادره أبداً</h4>
+<h4 dir="rtl">2.3 ما يبقى على جهازك ولا يغادره أبداً</h4>
 <ul dir="rtl">
 <li><strong>سجلُّ قيودك التفصيليّ</strong>: كلُّ عمليةِ تسجيلٍ بتاريخها ووقتها بالثانية وعددِها ومصدرِها (يدويّ · من الإشعار · من المسبحة). <strong>لا يُرفَع منه شيء</strong> — المرفوعُ خلاصةُ اليوم وحدها.</li>
-<li><strong>كلُّ إعداداتك</strong>: مواعيدُ التذكير، الهدف اليوميّ، النغمةُ المختارة ومستوى الصوت، إعداداتُ المسبحة والشريط الدائم، حجمُ الخطّ… إلخ.</li>
+<li><strong>إعداداتُك إن لم تُسجّل الدخول.</strong> ومع الدخول يبقى ملفُّ النغمة الذي تختاره على جهازك وحده.</li>
 <li><strong>حالةُ المسبحة</strong> وعدّادُها الجاري.</li>
 </ul>
-<h4 dir="rtl">٢-٤ ما لا يُجمع البتّة</h4>
-<p dir="rtl"><strong>لا يُسجَّل صوتٌ ولا يُحفَظ ولا يُرسَل.</strong> يملك التطبيق ميزةً اختياريةً <strong>مطفأةً افتراضياً</strong> اسمُها «🎙 يتبع الضجيج المحيط»: إن شغّلتَها بنفسك، يقيس التطبيق <strong>شدّةَ الضجيج حولك لنحو ستّ من عشرة أجزاء من الثانية</strong> ليختار حجمَ التنبيه المناسب، ثم يحوّل القياسَ إلى <strong>رقمٍ واحدٍ بين 0 و100</strong> ويُغلق الميكروفونَ فوراً. لا تُحفَظ عيّنةٌ صوتية، ولا يُكتب ملفٌّ، ولا يُرسَل شيءٌ إلى أيّ خادم. وإذنُ الميكروفون لا يُطلَب عند التثبيت بل <strong>لحظةَ تشغيلك للميزة وحدها</strong>، ورفضُه لا يعطّل التطبيق (يعود إلى حجمٍ ثابت).</p>
-<p dir="rtl">كذلك <strong>لا يُجمع ولا يُقرأ</strong>: الموقعُ الجغرافي · جهاتُ الاتصال · الرسائلُ · التقويم · الصورُ ومقاطعُ الفيديو · الملفاتُ والمستندات · قائمةُ التطبيقات المثبَّتة · سجلُّ التصفّح · <strong>المعرّفُ الإعلانيّ</strong> · تقاريرُ الأعطال والتشخيص.</p>
+<h4 dir="rtl">2.4 ما لا يُجمع البتّة</h4>
+<p dir="rtl"><strong>الميكروفون:</strong> يُستعمل لأمرين اختياريين، ولا يعمل أيٌّ منهما إلا بموافقتك. والتطبيق لا يسجّل صوتَك ولا يحفظه في أيٍّ منهما.</p>
+<p dir="rtl"><strong>(أ) الضجيج المحيط:</strong> ميزةٌ اختيارية <strong>مطفأةً افتراضياً</strong> اسمُها «🎙 يتبع الضجيج المحيط»: إن شغّلتَها بنفسك، يقيس التطبيق <strong>شدّةَ الضجيج حولك لنحو ستّ من عشرة أجزاء من الثانية</strong> ليختار حجمَ التنبيه المناسب، ثم يحوّل القياسَ إلى <strong>رقمٍ واحدٍ بين 0 و100</strong> ويُغلق الميكروفونَ فوراً. لا تُحفَظ عيّنةٌ صوتية، ولا يُكتب ملفٌّ، ولا يُرسَل شيءٌ إلى أيّ خادم. وإذنُ الميكروفون لا يُطلَب عند التثبيت بل <strong>لحظةَ تشغيلك للميزة وحدها</strong>، ورفضُه لا يعطّل التطبيق (يعود إلى حجمٍ ثابت).</p>
+<p dir="rtl"><strong>(ب) ميزتا «تلاوة» و«سمّع» في المصحف:</strong> اختياريتان، ولا تعملان إلا بموافقتك. أثناءهما تحوّل <strong>خدمةُ التعرّف على الكلام في جوالك</strong> (وغالباً هي من جوجل) تلاوتَك إلى كلمات، <strong>وقد ترسل صوتَك إلى خوادمها</strong> وفق سياسة خصوصيتها. وإن كان جوالُك يتعرّف على العربية بنفسه استُعمل ذلك. ويتوقف الميكروفون حين تتوقف أو تخرج من المصحف. التطبيق لا يسجّل صوتَك ولا يحفظه ولا يرسله إلينا؛ والبحثُ عن موضعك في المصحف يجري داخل الجوال. ويُحفَظ من التسميع أرقامُ الآيات والكلمات التي تحتاج مراجعة فقط، على جوالك، ومع إعداداتك في حسابك إن سجّلتَ الدخول.</p>
+<p dir="rtl"><strong>الموقعُ التقريبي (اختياري):</strong> إن سمحتَ به لحساب مواقيت الصلاة والقبلة على جوالك وساعتك، يقرأ التطبيقُ موقعَ جوالك <strong>التقريبيّ وحده</strong> وهو مفتوح، ويدوّره إلى نحو كيلومتر، ويحفظه على جوالك وساعتك فقط. <strong>لا يُرسل إلينا ولا إلى أي جهة</strong>، ولا يدخل المزامنةَ ولا النسخَ الاحتياطي. وتستطيع أن تختار مدينتك بيدك بدلاً منه. ولإيقافه اسحب إذنَ الموقع من إعدادات الجوال، وإطفاؤه من الإعدادات ← «ساعتك» يمحوه من الساعة، ويُمحى من الجوال بمسح بيانات التطبيق أو إزالته.</p>
+<p dir="rtl"><strong>النبض (اختياري، لمن ثبّت التطبيق على ساعته):</strong> إن سمحتَ به على الساعة، يقرأ تطبيقُ الساعة نبضَك ليعرضه لك ويلخّصه، ويرسل النبضَ وملخّصَه إلى <strong>جوالك أنت وحده</strong>. <strong>لا يُرسل إلينا ولا إلى أي جهة، ولا يدخل المزامنة.</strong> وقد تدخل الملخّصاتُ اليومية نسختَك الاحتياطية في حسابك أنت على جوجل (البند 6). وهو للاطلاع وليس تشخيصاً طبياً. ولإيقافه اسحب الإذنَ من إعدادات الساعة، ويُمحى بمسح بيانات التطبيق أو إزالته.</p>
+<p dir="rtl">كذلك <strong>لا يُجمع ولا يُقرأ</strong>: الموقعُ الدقيق ولا الموقعُ في الخلفية · جهاتُ الاتصال · الرسائلُ · التقويم · الصورُ ومقاطعُ الفيديو · الملفاتُ والمستندات · قائمةُ التطبيقات المثبَّتة · سجلُّ التصفّح · <strong>المعرّفُ الإعلانيّ</strong> · تقاريرُ الأعطال والتشخيص.</p>
+<h4 dir="rtl">2.5 المصحف: ما يُجلب من الإنترنت حين تطلبه</h4>
+<p dir="rtl">نصُّ المصحف داخل التطبيق، وقراءتُه تعمل بلا إنترنت. وحين تطلب أنت واحداً مما يلي يجلبه التطبيق من موقعه:</p>
+<ul dir="rtl">
+<li><strong>الاستماع للتلاوة</strong>: من <code>cdn.islamic.network</code></li>
+<li><strong>صوتُ الكلمة الواحدة</strong>: من <code>audio.qurancdn.com</code></li>
+<li><strong>التفسير</strong>: من <code>api.alquran.cloud</code></li>
+</ul>
+<p dir="rtl">يصل الموقعَ رقمُ ما طلبتَه (الآية أو الكلمة أو الصفحة)، ويرى عنوانَ اتصالك بالإنترنت كما يحدث عند فتح أيّ موقع. <strong>لا يرسل التطبيق إليه أيّ بياناتٍ عنك.</strong></p>
 <hr>
-<h3 dir="rtl">٣. الأذونات ولماذا يطلبها التطبيق</h3>
+<h3 dir="rtl">3. الأذونات ولماذا يطلبها التطبيق</h3>
 <table dir="rtl">
 <tr><th>الإذن</th><th>العلّة</th></tr>
-<tr><td><code>INTERNET</code></td><td><strong>لمزامنة جوجل الاختيارية وحدها</strong> — لا يُستعمل قبل تسجيل دخولك، ولا يتّصل التطبيق بأيّ خادمٍ آخر</td></tr>
+<tr><td><code>INTERNET</code></td><td>صوتُ المصحف وتفسيرُه حين تطلبهما (البند 2.5)، ومزامنةُ جوجل الاختيارية بعد تسجيل دخولك</td></tr>
 <tr><td><code>POST_NOTIFICATIONS</code></td><td>إظهارُ تذكيرات الاستغفار والشريط الدائم — وهي جوهرُ التطبيق</td></tr>
 <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>ضبطُ التذكير في وقته المحدَّد بدقّة (تذكيرٌ يتأخّر ساعةً لا معنى له)</td></tr>
 <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>إعادةُ جدولة تذكيراتك بعد إعادة تشغيل الجهاز</td></tr>
 <tr><td><code>VIBRATE</code></td><td>الاهتزازُ مع التنبيه إن اخترتَه</td></tr>
 <tr><td><code>WAKE_LOCK</code> + خدمة أمامية من نوع <code>specialUse</code></td><td>استمرارُ المسبحة الآلية والشريط الدائم والشاشةُ مطفأة، بتشغيلك أنت وبإيقافك أنت</td></tr>
-<tr><td>خدمة أمامية من نوع <code>mediaPlayback</code></td><td>تشغيلُ نغمة التنبيه حتى وإن كان التطبيق في الخلفية</td></tr>
-<tr><td><code>RECORD_AUDIO</code></td><td><strong>قياسُ شدّة الضجيج لحظياً فقط</strong> وأنت في التطبيق، للميزة الاختيارية المطفأة افتراضياً الموصوفة في البند ٢-٤ — <strong>لا تسجيل</strong>، ولا قياسَ والتطبيقُ مغلق (يمنعه النظام)، فلحظةَ التنبيه يُستعمل الحجمُ الثابت</td></tr>
+<tr><td>خدمة أمامية من نوع <code>mediaPlayback</code></td><td>تشغيلُ نغمة التنبيه والأذان وتلاوة المصحف حتى وإن كان التطبيق في الخلفية</td></tr>
+<tr><td><code>RECORD_AUDIO</code></td><td>الميزتان الاختياريتان في البند 2.4: <strong>قياسُ شدّة الضجيج</strong> لحظياً وأنت في التطبيق، و<strong>«تلاوة» و«سمّع»</strong> في المصحف — التطبيق <strong>لا يسجّل</strong>. ومن أندرويد 11 يمنع النظامُ القياسَ والتطبيقُ مغلق، وقبله قد تُقاس الشدّةُ لحظةَ التنبيه إن شغّلتَ ميزة الضجيج</td></tr>
+<tr><td><code>ACCESS_COARSE_LOCATION</code></td><td>الموقعُ <strong>التقريبيّ</strong> لمواقيت الصلاة والقبلة على جوالك وساعتك — اختياريّ، بضغطتك، ولا يخرج من جهازيك</td></tr>
+<tr><td><code>ACCESS_NOTIFICATION_POLICY</code></td><td>تشغيلُ «عدم الإزعاج» وقت الصلاة وإطفاؤه بعدها إن اخترتَ ذلك — ولا تُقرأ إشعاراتُك</td></tr>
 <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>معرفةُ توفُّر الاتصال قبل محاولة المزامنة — تضيفه مكتباتُ جوجل</td></tr>
 <tr><td>محرّكُ النطق في جهازك (بلا إذن)</td><td>نطقُ صيغة الاستغفار إن فعّلتَه — يجري في جهازك بمحرّكه، ولا يُرسَل نصٌّ ولا صوتٌ إلينا</td></tr>
 </table>
 <hr>
-<h3 dir="rtl">٤. أين تُخزَّن بياناتك ومن يستطيع الوصول إليها</h3>
+<h3 dir="rtl">4. أين تُخزَّن بياناتك ومن يستطيع الوصول إليها</h3>
 <ul dir="rtl">
 <li><strong>على جهازك</strong>: في تخزين التطبيق الخاصّ (SharedPreferences)، لا تقرؤه التطبيقاتُ الأخرى.</li>
 <li><strong>في السحابة (بعد دخولك فقط)</strong>: في مشروع Firebase التابع للناشر باسم <code>istighfar-app-eadd0</code>، وقاعدةُ Firestore فيه في منطقة <strong>me-central2 (الدمام — المملكة العربية السعودية)</strong>.</li>
 <li><strong>من يصل إليها؟</strong></li>
 <li><strong>أنت</strong>، من أيّ جهازٍ تدخل فيه بالحساب نفسه.</li>
 <li><strong>جوجل (Google LLC / Firebase)</strong> بوصفها <strong>مزوّدَ بنيةٍ ومعالِجاً</strong> ينفّذ التخزينَ والمصادقةَ نيابةً عنّا، وفق سياساتها وشروطها.</li>
+<li><strong>خدمةُ التعرّف على الكلام في جوالك</strong>: صوتُك أثناء «تلاوة» و«سمّع» وحدهما، إن استعملتَهما (البند 2.4).</li>
 <li><strong>الناشر</strong>: قواعدُ الأمان السحابية تقصر كلَّ مستخدمٍ على بياناته وحدها، غير أنّ الناشرَ — بوصفه مالكَ مشروع Firebase — يملك تقنياً إمكانَ الاطّلاع الإداريّ من لوحة التحكّم. <strong>والتزامُنا المكتوب</strong>: لا نطّلع على بيانات أيّ مستخدمٍ إلّا بطلبٍ صريحٍ منه (كمساعدته على استرجاعٍ أو حذف)، أو عند ضرورةٍ تقنيةٍ قصوى، ولا نستعملها لأيّ غرضٍ آخر ألبتّة.</li>
 <li><strong>لا أحدَ غير هؤلاء.</strong> لا نبيع بياناتك ولا نؤجّرها ولا نشاركها مع معلنين ولا وسطاءِ بيانات ولا أيّ طرفٍ ثالث. ولا نفصح عنها إلّا إن ألزَمنا نظامٌ ساري المفعول أو أمرٌ قضائيّ مختصّ.</li>
 </ul>
 <hr>
-<h3 dir="rtl">٥. لا إعلانات ولا تحليلات</h3>
-<p dir="rtl">لا يحوي التطبيق أيّ مكتبةِ إعلانات، ولا Google Analytics، ولا Firebase Analytics، ولا Crashlytics، ولا أيّ أداةِ تتبّعٍ أو قياسِ سلوك. والحِزَمُ الخارجية المضافة <strong>ثلاثٌ</strong> (ومعها ما تعتمد عليه من مكتبات جوجل نفسِها): <code>firebase-auth</code> (تسجيل الدخول) و<code>firebase-firestore</code> (تخزين المزامنة) و<code>play-services-auth</code> (نافذةُ اختيار حساب جوجل). ولا تُحمَّل صفحاتُ التطبيق أيَّ ملفٍّ من الإنترنت: كلُّ ما تراه وتسمعه مرفَقٌ داخل الحزمة.</p>
+<h3 dir="rtl">5. لا إعلانات ولا تحليلات</h3>
+<p dir="rtl">لا يحوي التطبيق أيّ مكتبةِ إعلانات، ولا Google Analytics، ولا Firebase Analytics، ولا Crashlytics، ولا أيّ أداةِ تتبّعٍ أو قياسِ سلوك. والحِزَمُ الخارجية المضافة إلى تطبيق الجوال <strong>أربع</strong> (ومعها ما تعتمد عليه من مكتبات جوجل نفسِها): <code>firebase-auth</code> (تسجيل الدخول) و<code>firebase-firestore</code> (تخزين المزامنة) و<code>play-services-auth</code> (نافذةُ اختيار حساب جوجل) و<code>play-services-wearable</code> (الاتصالُ بساعتك). وكلُّ ما تراه وتسمعه مرفَقٌ داخل الحزمة، إلا صوتَ المصحف وتفسيرَه حين تطلبهما (البند 2.5).</p>
 <hr>
-<h3 dir="rtl">٦. النسخُ الاحتياطي في حسابك على جوجل</h3>
+<h3 dir="rtl">6. النسخُ الاحتياطي في حسابك على جوجل</h3>
 <p dir="rtl">نسخُ أندرويد الاحتياطيُّ التلقائيُّ مفعَّلٌ في التطبيق، فقد تُنسَخ ملفاتُ تفضيلاته (بياناتُ ورِدك وإعداداتُك، <strong>ومنها رمزُ جلسة الدخول إن كنتَ داخلاً</strong>) إلى <strong>نسختك الاحتياطية في حسابك أنت على جوجل</strong>، ويُستعمَل كذلك في نقل البيانات من جهازٍ قديمٍ إلى جديد. هذه النسخةُ ملكُ حسابك وتحت سيطرة جوجل وسياساتِ التشفير لديها — <strong>ولا نصل إليها ولا نطّلع عليها</strong>. يمكنك تعطيلُ هذه الميزة من إعدادات نظام أندرويد (النسخُ الاحتياطي).</p>
 <hr>
-<h3 dir="rtl">٧. مشاركةُ نسخةٍ من بياناتك بيدك (زرّ «📤 تصدير»)</h3>
+<h3 dir="rtl">7. مشاركةُ نسخةٍ من بياناتك بيدك (زرّ «📤 تصدير»)</h3>
 <p dir="rtl">عند ضغطك زرَّ التصدير يكتب التطبيقُ نسخةً من بياناتك المحلية <strong>ملفَّ JSON في مجلد «التنزيلات» على جهازك</strong>، ثم لك أن تشاركه بيدك مع <strong>التطبيق أو الشخص الذي تختاره أنت</strong>. هذه العمليةُ <strong>لا تمرّ بنا ولا بخوادمنا</strong>، والمسؤوليةُ عن وجهة الملفّ لك وحدك. والاستيرادُ يقرأ ملفاً تختاره أنت ولا يقرأ غيرَه.</p>
 <hr>
-<h3 dir="rtl">٨. «🔗 رمز ربط المتصفح» (اختياريّ وبضغطةٍ صريحة)</h3>
+<h3 dir="rtl">8. «🔗 رمز ربط المتصفح» (اختياريّ وبضغطةٍ صريحة)</h3>
 <p dir="rtl">إن كنتَ تستعمل إضافةَ المتصفّح المرافقة، فللتطبيق رمزٌ نصّيٌّ يحمل معرّفَ حسابك ورمزَ تجديدِ جلسته، تلصقه في الإضافة مرّةً واحدة فتُزامَن مع البيانات نفسِها في حسابك. <strong>وتوضيحٌ دقيق</strong>: هذا الرمز يُطلب من جوجل <strong>ويُحفَظ على جهازك لحظةَ تسجيل دخولك</strong> لا لحظةَ ضغطك، <strong>ويُعرض لك</strong> بضغطةٍ صريحةٍ منك وحدها — فهو مخزَّنٌ على جهازك وإن لم تعرضه قطّ.</p>
 <p dir="rtl"><strong>⚠ هذا الرمزُ سرٌّ بقدر حسابك على جوجل</strong>: من ملكه وصَل إلى بيانات مزامنتك. لا تعرضه لأحدٍ ولا تصوّره ولا تنشره. ويُحفَظ محلياً على جهازك فقط، <strong>ولا يُرسَل إلينا ولا يمرّ بخوادمنا</strong>.</p>
 <hr>
-<h3 dir="rtl">٩. مدّة الاحتفاظ</h3>
+<h3 dir="rtl">9. مدّة الاحتفاظ</h3>
 <ul dir="rtl">
 <li><strong>محلياً</strong>: تبقى بياناتك على جهازك ما بقي التطبيقُ مثبَّتاً؛ وتُمحى بإلغاء التثبيت أو بمسح بيانات التطبيق.</li>
-<li><strong>سحابياً</strong>: تبقى ما دام حسابُك قائماً — لأنّ غرضَها استعادةُ ورِدك بعد سنوات — وتُحذف عند طلبك الحذف كما في البند ١٠، وتُنفَّذ خلال <strong>٣٠ يوماً كحدٍّ أقصى</strong> (وعملياً خلال أيام).</li>
+<li><strong>سحابياً</strong>: تبقى ما دام حسابُك قائماً — لأنّ غرضَها استعادةُ ورِدك بعد سنوات — وتُحذف عند طلبك الحذف كما في البند 10، وتُنفَّذ خلال <strong>30 يوماً كحدٍّ أقصى</strong> (وعملياً خلال أيام).</li>
 </ul>
 <hr>
-<h3 dir="rtl" id="delete">١٠. كيف تحذف بياناتك</h3>
+<h3 dir="rtl" id="delete">10. كيف تحذف بياناتك</h3>
 <p dir="rtl"><strong>(أ) البياناتُ المحلية على جهازك</strong></p>
 <p dir="rtl">ألغِ تثبيتَ التطبيق، أو: إعدادات النظام ← التطبيقات ← «مُذكِّر الاستغفار» ← التخزين ← مسح البيانات. يمحو هذا كلَّ ما على الجهاز فوراً.</p>
 <p dir="rtl"><strong>(ب) إيقافُ المزامنة</strong></p>
@@ -129,45 +146,45 @@
 <li>كلَّ وثائق مزامنتك تحت <code>users/{معرّفك}/sync</code> (أي مجاميعَ أيامك كلَّها)، <strong>و</strong></li>
 <li>سجلَّ حسابك في Firebase Authentication (بريدك ومعرّفك).</li>
 </ul>
-<p dir="rtl">ونؤكّد لك التنفيذَ بالبريد. المدّة: <strong>٣٠ يوماً كحدٍّ أقصى</strong>. ولا يُحذف بهذا ما على جهازك — امسحه بالطريقة (أ).</p>
+<p dir="rtl">ونؤكّد لك التنفيذَ بالبريد. المدّة: <strong>30 يوماً كحدٍّ أقصى</strong>. ولا يُحذف بهذا ما على جهازك — امسحه بالطريقة (أ).</p>
 <p dir="rtl">صفحةُ طلب الحذف على الويب: <strong><a href="delete.html">صفحةُ حذف الحساب والبيانات</a></strong></p>
 <p dir="rtl"><strong>ومن داخل التطبيق مباشرة</strong>: الإعدادات ← ☁ مزامنة جوجل ← «🗑 حذف حسابي وبياناتي السحابية»، ثم تأكيد. يحذف الزرُّ وثائقَ مزامنتك ثمّ حسابَك، ويمسح بيانات الجلسة من جهازك.</p>
 <p dir="rtl"><strong>(د) سحبُ صلاحية الوصول من حسابك على جوجل</strong></p>
 <p dir="rtl">من <code>myaccount.google.com</code> ← الأمان ← تطبيقات الجهات الخارجية، يمكنك سحبُ وصول التطبيق. <strong>⚠ هذا يمنع الدخولَ مستقبلاً ولا يحذف الوثائق المخزَّنة</strong> — للحذف استعمل (ج).</p>
 <hr>
-<h3 dir="rtl">١١. الأمن</h3>
+<h3 dir="rtl">11. الأمن</h3>
 <ul dir="rtl">
-<li>كلُّ اتصالٍ يخرج من التطبيق يمرّ عبر <strong>HTTPS/TLS</strong> إلى نطاقات جوجل حصراً — ومنها: <code>accounts.google.com</code> · <code>identitytoolkit.googleapis.com</code> · <code>securetoken.googleapis.com</code> · <code>firestore.googleapis.com</code> — وما تستعمله مكتباتُ جوجل نفسُها من نطاقاتها. <strong>ولا اتصالَ بأيّ خادمٍ غير جوجل البتّة.</strong></li>
+<li>كلُّ اتصالٍ يخرج من التطبيق يمرّ عبر <strong>HTTPS/TLS</strong>. فالمزامنةُ إلى نطاقات جوجل، ومنها: <code>accounts.google.com</code> · <code>identitytoolkit.googleapis.com</code> · <code>securetoken.googleapis.com</code> · <code>firestore.googleapis.com</code> — وما تستعمله مكتباتُ جوجل نفسُها من نطاقاتها. وصوتُ المصحف وتفسيرُه من المواقع الثلاثة في البند 2.5. <strong>ولا اتصالَ بغير ذلك.</strong></li>
 <li>تُخزَّن البياناتُ في السحابة على بنية جوجل، وتُشفَّر أثناء النقل وأثناء الاستقرار لدى جوجل وفق ممارساتها.</li>
 <li>قواعدُ الأمان في Firestore تقصر كلَّ مستخدمٍ على مساره <code>users/{معرّفه}</code> قراءةً وكتابةً وحذفاً.</li>
 <li>بياناتُك المحلية في تخزينٍ خاصٍّ بالتطبيق لا تصل إليه التطبيقاتُ الأخرى في الجهاز.</li>
 <li>ومع ذلك: <strong>لا وسيلةَ نقلٍ أو تخزينٍ إلكترونيٍّ آمنةٌ بالمطلق</strong>، ولا نستطيع ضمانَ الأمان المطلق.</li>
 </ul>
 <hr>
-<h3 dir="rtl">١٢. الأطفال</h3>
-<p dir="rtl">التطبيقُ غيرُ موجَّهٍ للأطفال دون <strong>١٣</strong> سنة، ولا نجمع عن قصدٍ بياناتٍ منهم. وميزةُ الدخول بحساب جوجل تفترض حساباً صالحاً للاستعمال. إن علمتَ أنّ طفلاً سجّل الدخول وتريد حذفَ بياناته، راسلنا على <strong>ammarfor@gmail.com</strong> وننفّذ الحذفَ فوراً.</p>
+<h3 dir="rtl">12. الأطفال</h3>
+<p dir="rtl">التطبيقُ غيرُ موجَّهٍ للأطفال دون <strong>13</strong> سنة، ولا نجمع عن قصدٍ بياناتٍ منهم. وميزةُ الدخول بحساب جوجل تفترض حساباً صالحاً للاستعمال. إن علمتَ أنّ طفلاً سجّل الدخول وتريد حذفَ بياناته، راسلنا على <strong>ammarfor@gmail.com</strong> وننفّذ الحذفَ فوراً.</p>
 <hr>
-<h3 dir="rtl">١٣. حقوقك</h3>
+<h3 dir="rtl">13. حقوقك</h3>
 <p dir="rtl">لك — أينما كنتَ ووفق الأنظمة السارية، ومنها نظامُ حماية البيانات الشخصية في المملكة العربية السعودية (PDPL) واللائحةُ الأوروبية العامة (GDPR) حيث تنطبق —:</p>
 <ul dir="rtl">
 <li><strong>الاطّلاع</strong> على ما نحتفظ به عنك، و<strong>الحصولُ على نسخةٍ</strong> منه.</li>
 <li><strong>تصحيحُ</strong> ما كان خطأً.</li>
-<li><strong>الحذفُ</strong> الكامل (البند ١٠).</li>
+<li><strong>الحذفُ</strong> الكامل (البند 10).</li>
 <li><strong>سحبُ الموافقة</strong> في أيّ وقت — والمزامنةُ كلُّها قائمةٌ على موافقتك بتسجيل الدخول، وسحبُها بالخروج أو بالحذف.</li>
 <li><strong>الاعتراضُ</strong> على المعالجة أو تقييدُها.</li>
 </ul>
-<p dir="rtl">راسلنا على <strong>ammarfor@gmail.com</strong> ونجيب خلال <strong>٣٠ يوماً كحدٍّ أقصى</strong>.</p>
+<p dir="rtl">راسلنا على <strong>ammarfor@gmail.com</strong> ونجيب خلال <strong>30 يوماً كحدٍّ أقصى</strong>.</p>
 <hr>
-<h3 dir="rtl">١٤. الأساس النظاميّ للمعالجة</h3>
-<p dir="rtl">المعالجةُ كلُّها قائمةٌ على <strong>موافقتك الصريحة</strong>: لا يُجمع شيءٌ ولا يُرفع قبل ضغطك زرَّ الدخول بحساب جوجل، وسحبُ الموافقة متاحٌ في أيّ لحظة.</p>
+<h3 dir="rtl">14. الأساس النظاميّ للمعالجة</h3>
+<p dir="rtl">المعالجةُ كلُّها قائمةٌ على <strong>موافقتك الصريحة</strong>: لا نجمع شيئاً ولا يُرفع إلى حسابك شيءٌ قبل ضغطك زرَّ الدخول بحساب جوجل، ولا تعمل «تلاوة» و«سمّع» قبل موافقتك، وسحبُ الموافقة متاحٌ في أيّ لحظة.</p>
 <hr>
-<h3 dir="rtl">١٥. نقلُ البيانات خارج بلدك</h3>
+<h3 dir="rtl">15. نقلُ البيانات خارج بلدك</h3>
 <p dir="rtl">تُخزَّن بياناتُ المزامنة في منطقة <strong>me-central2 (الدمام — السعودية)</strong> لدى جوجل. وقد تُعالِج جوجلُ بيانات المصادقة (بريدك ومعرّفك) في مراكز بياناتها في دولٍ أخرى وفق سياستها وضماناتها التعاقدية.</p>
 <hr>
-<h3 dir="rtl">١٦. تعديلاتُ هذه السياسة</h3>
+<h3 dir="rtl">16. تعديلاتُ هذه السياسة</h3>
 <p dir="rtl">قد نحدّث هذه الصفحة عند تغيّر التطبيق. ويُحدَّث معها «تاريخُ آخر تحديث» أعلاه. وإن كان التغييرُ جوهريّاً — كجمعِ نوعٍ جديدٍ من البيانات — أعلنّاه داخل التطبيق قبل سريانه.</p>
 <hr>
-<h3 dir="rtl">١٧. التواصل</h3>
+<h3 dir="rtl">17. التواصل</h3>
 <p dir="rtl"><strong>البريد:</strong> ammarfor@gmail.com</p>
 <p dir="rtl"><strong>الناشر:</strong> Ammar Alshaer</p>
 <p dir="rtl">نرحّب بكلّ سؤالٍ أو طلبِ حذفٍ أو ملاحظة.</p>
@@ -179,49 +196,64 @@
 <p dir="ltr"><strong>Package ID:</strong> <code>com.kaf.istighfar</code></p>
 <p dir="ltr"><strong>Publisher:</strong> Ammar Alshaer</p>
 <p dir="ltr"><strong>Contact e-mail:</strong> ammarfor@gmail.com</p>
-<p dir="ltr"><strong>Last updated:</strong> 2026-11-05 &middot; <strong>App version:</strong> 2.5.1</p>
+<p dir="ltr"><strong>Last updated:</strong> 2026-12-31 &middot; <strong>App version:</strong> 4.9.0</p>
 <hr>
 <h3 dir="ltr">1. Summary in four lines</h3>
 <ul dir="ltr">
-<li>The app works <strong>fully offline</strong>. Your data stays on your device unless <strong>you</strong> sign in with a Google account.</li>
-<li>If you sign in — which is <strong>entirely optional</strong> — exactly two things are uploaded: <strong>your e-mail address and account ID</strong> (for authentication), and <strong>your daily dhikr total plus the time of the last entry of that day</strong>.</li>
-<li><strong>No ads · no analytics · no tracking · no data selling · no sharing with any third party.</strong></li>
-<li><strong>No audio is ever recorded.</strong> No location, contacts, photos or files are read — except a backup file <strong>you pick yourself</strong> when you tap “📥 Import”; nothing else is read and nothing is sent anywhere.</li>
+<li>The app works <strong>offline</strong>, except for what you ask for: Quran audio and tafsir, the “Follow” and “Recite” modes, and optional sync. Your data stays on your device unless <strong>you</strong> sign in with a Google account.</li>
+<li>If you sign in — which is <strong>entirely optional</strong> — three things are uploaded: <strong>your e-mail address and account ID</strong> (for authentication), <strong>your daily dhikr total plus the time of the last entry of that day</strong>, and <strong>your app settings</strong>, including your place and bookmarks in the mushaf.</li>
+<li><strong>No ads · no analytics · no tracking · no data selling.</strong> Everything the Quran features connect to when you use them is listed in 2.4 and 2.5.</li>
+<li><strong>The app never records or stores your voice.</strong> No contacts, photos or files are read — except a file <strong>you pick yourself</strong>: a backup when you tap “📥 Import”, or a sound for the adhan; no other file is read, and the file is not sent anywhere.</li>
 </ul>
 <hr>
 <h3 dir="ltr">2. What is collected and what is not</h3>
 <h4 dir="ltr">2.1 Before sign-in (the default state)</h4>
-<p dir="ltr"><strong>Nothing is collected and nothing is sent.</strong> The app makes no network connection at all, and stores everything you enter in the app’s private storage on your device. Sign-in never happens automatically or at install time — only when you tap “☁ Sign in with Google”.</p>
+<p dir="ltr"><strong>We collect nothing from you.</strong> The app goes online only when you ask for Quran audio or tafsir (section 2.5), and stores everything you enter in the app’s private storage on your device. Sign-in never happens automatically or at install time — only when you tap “☁ Sign in with Google”.</p>
 <h4 dir="ltr">2.2 After you sign in with Google (optional)</h4>
 <p dir="ltr">Only the following is collected:</p>
 <table dir="ltr">
 <tr><th>Collected</th><th>Stored in</th><th>Why</th></tr>
 <tr><td><strong>Your e-mail address</strong>, user ID (UID) and sign-in timestamps</td><td>Firebase Authentication (a Google service)</td><td>To identify you so your data reaches your device and no one else’s, and to display your e-mail in Settings so you know which account is active</td></tr>
 <tr><td><strong>Daily dhikr total</strong> and the <strong>time of the last entry of that day</strong> (hours and minutes)</td><td>Cloud Firestore, at <code>users/{your-uid}/sync/days_YYYY</code> — one document per year</td><td>To sync your record across your devices and restore it if you change device or reinstall</td></tr>
+<tr><td><strong>App settings</strong>: reminders, goal, sounds and appearance, plus your place in the mushaf, bookmarks, pages read and words to review</td><td>Cloud Firestore, at <code>users/{your-uid}/sync/cfg</code></td><td>So your settings and your place are the same on your devices</td></tr>
 </table>
-<p dir="ltr">The literal shape of a single cloud record is: <code>&quot;2026-09-06&quot;: { &quot;v&quot;: 300, &quot;at&quot;: &quot;21:40&quot; }</code> — the date, the total for that date, and the time of the last entry. Nothing else.</p>
+<p dir="ltr">The literal shape of a single cloud record is: <code>&quot;2026-09-06&quot;: { &quot;v&quot;: 300, &quot;at&quot;: &quot;21:40&quot;, &quot;m&quot;: 200, &quot;s&quot;: 100 }</code> — the date, the total for that date, the time of the last entry, and how much of it was entered by hand or by the tasbih. Nothing else.</p>
 <p dir="ltr"><strong>When does syncing run?</strong> After sign-in it runs automatically when you open the app, at reminder times, and when you log a count from the notification bar — <strong>even while the app is closed</strong>. You can also run it manually with “🔄 Sync now”.</p>
 <h4 dir="ltr">2.3 What stays on your device and never leaves it</h4>
 <ul dir="ltr">
 <li><strong>Your detailed entry log</strong>: every logged action with its date, time to the second, count and source (manual · notification · tasbih counter). <strong>None of this is uploaded</strong> — only the daily summary is.</li>
-<li><strong>All your settings</strong>: reminder times, daily goal, chosen tone and volume, tasbih and persistent-bar settings, font size, etc.</li>
+<li><strong>Your settings, if you do not sign in.</strong> When you do, a tone file you picked still stays on your device only.</li>
 <li><strong>The tasbih counter state.</strong></li>
 </ul>
 <h4 dir="ltr">2.4 What is never collected</h4>
-<p dir="ltr"><strong>No audio is recorded, stored or transmitted.</strong> The app has an optional feature, <strong>off by default</strong>, called “🎙 Follow ambient noise”. If you turn it on yourself, the app measures <strong>the loudness around you for about 0.6 seconds</strong> to choose a suitable alert volume, converts it into <strong>a single number between 0 and 100</strong>, and immediately releases the microphone. No audio sample is saved, no file is written, nothing is transmitted. The microphone permission is not requested at install time but <strong>only at the moment you enable this feature</strong>, and denying it does not break the app (it falls back to a fixed volume).</p>
-<p dir="ltr">Also <strong>never collected or read</strong>: location · contacts · messages · calendar · photos and videos · files and documents · installed-app list · browsing history · <strong>advertising ID</strong> · crash logs and diagnostics.</p>
+<p dir="ltr"><strong>Microphone:</strong> it is used for two optional things, and neither starts without your consent. The app does not record or store your voice in either.</p>
+<p dir="ltr"><strong>(a) Ambient noise:</strong> an optional feature, <strong>off by default</strong>, called “🎙 Follow ambient noise”. If you turn it on yourself, the app measures <strong>the loudness around you for about 0.6 seconds</strong> to choose a suitable alert volume, converts it into <strong>a single number between 0 and 100</strong>, and immediately releases the microphone. No audio sample is saved, no file is written, nothing is transmitted. The microphone permission is not requested at install time but <strong>only at the moment you enable this feature</strong>, and denying it does not break the app (it falls back to a fixed volume).</p>
+<p dir="ltr"><strong>(b) “Follow” and “Recite” in the mushaf:</strong> both are optional and start only after you agree. During them, <strong>your phone’s speech recognition service</strong> (usually Google) turns your recitation into words and <strong>may send your voice to its servers</strong> under its own privacy policy. If your phone can recognise Arabic on the device, that is used instead. The microphone stops when you stop or leave the mushaf. The app never records, stores or sends us your voice, and finding your place happens on the phone. All that is kept from a recitation is the numbers of the verses and words to review, on your phone, and with your settings in your account if you sign in.</p>
+<p dir="ltr"><strong>Approximate location (optional):</strong> if you allow it to calculate prayer times and the qibla on your phone and watch, the app reads your phone’s <strong>approximate location only</strong>, while it is open, rounds it to about one kilometre and keeps it on your phone and watch only. <strong>It is never sent to us or to anyone</strong>, and is not part of sync or backups. You can choose your city by hand instead. To stop it, remove the location permission in your phone’s settings; turning it off in Settings → Your watch erases it from the watch; clearing the app’s data or uninstalling it erases it from the phone.</p>
+<p dir="ltr"><strong>Heart rate (optional, if you install the app on your watch):</strong> if you allow it on the watch, the watch app reads your heart rate to show and summarise it, and sends the readings and summary to <strong>your own phone only</strong>. <strong>They are never sent to us or to anyone, and are not part of sync.</strong> Daily summaries may be included in your own Google account backup (section 6). This is for information, not a medical diagnosis. To stop it, remove the permission in the watch’s settings; clearing the app’s data or uninstalling it erases the readings.</p>
+<p dir="ltr">Also <strong>never collected or read</strong>: precise or background location · contacts · messages · calendar · photos and videos · files and documents · installed-app list · browsing history · <strong>advertising ID</strong> · crash logs and diagnostics.</p>
+<h4 dir="ltr">2.5 The mushaf: what is fetched online when you ask</h4>
+<p dir="ltr">The Quran text ships inside the app and reading works offline. When you ask for one of the following, the app fetches it from its site:</p>
+<ul dir="ltr">
+<li><strong>Listening to recitation</strong>: from <code>cdn.islamic.network</code></li>
+<li><strong>Audio of a single word</strong>: from <code>audio.qurancdn.com</code></li>
+<li><strong>Tafsir</strong>: from <code>api.alquran.cloud</code></li>
+</ul>
+<p dir="ltr">The site receives the number of what you asked for (verse, word or page) and sees your IP address, as any website does. <strong>The app sends it no data about you.</strong></p>
 <hr>
 <h3 dir="ltr">3. Permissions and why</h3>
 <table dir="ltr">
 <tr><th>Permission</th><th>Reason</th></tr>
-<tr><td><code>INTERNET</code></td><td><strong>Only for optional Google sync</strong> — unused before you sign in; the app connects to no other server</td></tr>
+<tr><td><code>INTERNET</code></td><td>Quran audio and tafsir when you ask for them (section 2.5), and optional Google sync after you sign in</td></tr>
 <tr><td><code>POST_NOTIFICATIONS</code></td><td>To show reminders and the persistent counter bar — the core of the app</td></tr>
 <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>To fire reminders at the exact chosen time</td></tr>
 <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>To re-schedule your reminders after a device restart</td></tr>
 <tr><td><code>VIBRATE</code></td><td>Vibration with alerts, if you choose it</td></tr>
 <tr><td><code>WAKE_LOCK</code> + <code>specialUse</code> foreground service</td><td>To keep the automatic tasbih counter and the persistent bar running with the screen off — started and stopped by you</td></tr>
 <tr><td><code>mediaPlayback</code> foreground service</td><td>To play the alert tone while the app is in the background</td></tr>
-<tr><td><code>RECORD_AUDIO</code></td><td><strong>Instantaneous loudness measurement only</strong> while you are in the app, for the optional, default-off feature in 2.4 — <strong>no recording</strong>, and no measurement while the app is closed (the system forbids it), so reminders use the fixed volume</td></tr>
+<tr><td><code>RECORD_AUDIO</code></td><td>The optional features in 2.4: an <strong>instantaneous loudness measurement</strong> while you are in the app, and <strong>“Follow” and “Recite”</strong> in the mushaf — the app does <strong>not record</strong>. From Android 11 the system blocks the measurement while the app is closed; on older versions loudness may be measured at alert time if you turned the noise feature on</td></tr>
+<tr><td><code>ACCESS_COARSE_LOCATION</code></td><td><strong>Approximate</strong> location for prayer times and the qibla on your phone and watch — optional, on your tap, never leaves your two devices</td></tr>
+<tr><td><code>ACCESS_NOTIFICATION_POLICY</code></td><td>To turn “Do Not Disturb” on at prayer time and off afterwards, if you choose to — your notifications are not read</td></tr>
 <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>To check connectivity before attempting a sync — added by the Google libraries</td></tr>
 <tr><td>Your device speech engine (no permission)</td><td>To speak the istighfar phrase if you enable it — it runs on your device; no text or audio is sent to us</td></tr>
 </table>
@@ -233,12 +265,13 @@
 <li><strong>Who can access it?</strong></li>
 <li><strong>You</strong>, from any device signed in with the same account.</li>
 <li><strong>Google (Google LLC / Firebase)</strong> as an <strong>infrastructure provider and processor</strong> performing storage and authentication on our behalf, under its own terms and policies.</li>
+<li><strong>Your phone’s speech recognition service</strong>: your voice during “Follow” and “Recite” only, if you use them (section 2.4).</li>
 <li><strong>The publisher</strong>: cloud security rules restrict every user to their own data; however the publisher, as owner of the Firebase project, technically has administrative visibility through the console. <strong>Our written commitment</strong>: we do not look at any user’s data except at that user’s explicit request (e.g. to help with recovery or deletion), or in case of a strict technical necessity — and never for any other purpose.</li>
 <li><strong>No one else.</strong> We do not sell, rent or share your data with advertisers, data brokers or any third party. We disclose it only if required by applicable law or a valid legal order.</li>
 </ul>
 <hr>
 <h3 dir="ltr">5. No ads, no analytics</h3>
-<p dir="ltr">The app contains no advertising library, no Google Analytics, no Firebase Analytics, no Crashlytics, and no tracking or behavioural-measurement tool of any kind. It adds exactly <strong>three</strong> external dependencies (together with the Google libraries they rely on): <code>firebase-auth</code> (sign-in), <code>firebase-firestore</code> (sync storage) and <code>play-services-auth</code> (the Google account chooser). The app’s pages load <strong>no</strong> file from the internet — everything you see and hear ships inside the package.</p>
+<p dir="ltr">The app contains no advertising library, no Google Analytics, no Firebase Analytics, no Crashlytics, and no tracking or behavioural-measurement tool of any kind. The phone app adds exactly <strong>four</strong> external dependencies (together with the Google libraries they rely on): <code>firebase-auth</code> (sign-in), <code>firebase-firestore</code> (sync storage), <code>play-services-auth</code> (the Google account chooser) and <code>play-services-wearable</code> (the link to your watch). Everything you see and hear ships inside the package, except Quran audio and tafsir when you ask for them (section 2.5).</p>
 <hr>
 <h3 dir="ltr">6. Android backup to your own Google account</h3>
 <p dir="ltr">Android auto-backup is enabled for this app, so its preference files (your record data and settings, <strong>including the sign-in session token if you are signed in</strong>) may be copied into <strong>your own Google account backup</strong>, and are also used for device-to-device transfer. That backup belongs to your account and is under Google’s control and encryption practices — <strong>we cannot access it and never see it</strong>. You may disable it in Android system settings (Backup).</p>
@@ -275,7 +308,7 @@
 <hr>
 <h3 dir="ltr">11. Security</h3>
 <ul dir="ltr">
-<li>Every outbound connection uses <strong>HTTPS/TLS</strong> and goes to Google domains only — among them: <code>accounts.google.com</code> · <code>identitytoolkit.googleapis.com</code> · <code>securetoken.googleapis.com</code> · <code>firestore.googleapis.com</code> — plus whatever Google’s own libraries use among its domains. <strong>There is no connection to any non-Google server.</strong></li>
+<li>Every outbound connection uses <strong>HTTPS/TLS</strong>. Sync goes to Google domains, among them: <code>accounts.google.com</code> · <code>identitytoolkit.googleapis.com</code> · <code>securetoken.googleapis.com</code> · <code>firestore.googleapis.com</code> — plus whatever Google’s own libraries use among its domains. Quran audio and tafsir come from the three sites in section 2.5. <strong>There is no other connection.</strong></li>
 <li>Cloud data is stored on Google infrastructure and encrypted in transit and at rest under Google’s practices.</li>
 <li>Firestore security rules restrict each user to their own <code>users/{uid}</code> path for read, write and delete.</li>
 <li>Local data lives in app-private storage that other apps on the device cannot read.</li>
@@ -297,7 +330,7 @@
 <p dir="ltr">Write to <strong>ammarfor@gmail.com</strong>; we respond within <strong>30 days at most</strong>.</p>
 <hr>
 <h3 dir="ltr">14. Legal basis</h3>
-<p dir="ltr">All processing rests on <strong>your explicit consent</strong>: nothing is collected or uploaded before you tap the Google sign-in button, and consent can be withdrawn at any moment.</p>
+<p dir="ltr">All processing rests on <strong>your explicit consent</strong>: we collect nothing and upload nothing to your account before you tap the Google sign-in button, “Follow” and “Recite” do not start before you agree, and consent can be withdrawn at any moment.</p>
 <hr>
 <h3 dir="ltr">15. International transfers</h3>
 <p dir="ltr">Sync data is stored in Google’s <strong>me-central2 (Dammam, Saudi Arabia)</strong> region. Google may process authentication data (your e-mail and UID) in data centres in other countries under its own policies and contractual safeguards.</p>
